@@ -1,11 +1,11 @@
-# Automated Optical Character Recognition (OCR) for License Plates
+## Automated Optical Character Recognition (OCR) for License Plates
 
-Computer Vision Final Project (#11) — **Group 1**
+Computer Vision Final Project (11) — **Group 1**
 - Abdulaziz Almana (`202301515`)
 - Muaid Aljaroudi (`202301465`)
 - Othman Alsaad (`202000574`)
 
-This project implements a license plate detection and OCR pipeline in Python using OpenCV and Tesseract OCR. It detects plate regions with contour, morphological, and color cues, corrects perspective tilt and skew, denoises and binarizes the plate crop, segments characters, and runs Tesseract 5 OCR with regional format post-processing (US, EU, UK, GCC).
+This project detects plate regions with contour, morphological, and color cues, corrects perspective tilt and skew, denoises and binarizes the plate crop, segments characters, and runs Tesseract 5 OCR with regional format post-processing for many countires with different license plates systems as it reads .
 
 ## Setup
 
@@ -18,7 +18,7 @@ This project implements a license plate detection and OCR pipeline in Python usi
    pip install -r requirements.txt
    ```
 
-## Datasets
+## Datasets we have used in this project
 
 1. **Kaggle Car License Plate Detection** (`andrewmvd/car-plate-detection`, 433 real vehicle images with PASCAL VOC XML annotations):
    ```bash
